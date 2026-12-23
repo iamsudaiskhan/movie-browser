@@ -1,5 +1,7 @@
 # Movie Browser
 
+[![tests](https://github.com/iamsudaiskhan/movie-browser/actions/workflows/tests.yml/badge.svg)](https://github.com/iamsudaiskhan/movie-browser/actions/workflows/tests.yml)
+
 Browse and search movies with live data from [TMDB](https://www.themoviedb.org). Built with React and Vite.
 
 ![The movie grid](docs/movies.png)
